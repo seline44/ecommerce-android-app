@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    tools:context=".OrderHistoryActivity">
+
+    <!-- Title for the Activity -->
+    <TextView
+        android:id="@+id/order_history_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="My Order History"
+        android:textColor="@android:color/black"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- RecyclerView to display the list of past orders -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/order_history_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/order_history_title"
+        android:layout_marginTop="16dp"
+        android:padding="8dp"
+        android:visibility="gone"
+        tools:listitem="@layout/item_admin_order" />
+
+    <!-- ProgressBar to show while the order history is loading -->
+    <ProgressBar
+        android:id="@+id/progress_bar_history"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="visible" />
+
+    <!-- TextView to display a message if no orders are found -->
+    <TextView
+        android:id="@+id/tv_empty_history"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="You have no past orders."
+        android:textColor="@android:color/darker_gray"
+        android:textSize="18sp"
+        android:visibility="gone" />
+
+</RelativeLayout>

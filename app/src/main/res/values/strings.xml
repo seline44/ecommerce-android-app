@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ECommerceApp</string>
+    <string name="product_image">Product Image</string>
+    <string name="user_avatar_description">User profile picture or icon</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dashboard item removed -->
+
+    <item
+        android:id="@+id/nav_manage_orders"
+        android:icon="@drawable/ic_baseline_shopping_cart_24"
+        android:title="Manage Orders" />
+
+    <item
+        android:id="@+id/nav_manage_users"
+        android:icon="@drawable/ic_baseline_people_24"
+        android:title="Manage Users" />
+
+    <item
+        android:id="@+id/nav_analytics"
+        android:icon="@drawable/ic_baseline_analytics_24"
+        android:title="Analytics" />
+</menu>

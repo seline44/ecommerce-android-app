@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btn_view_orders" type="id" />
+    <item name="btn_view_cart" type="id" />
+    <item name="btn_noodle" type="id" />
+    <item name="item_image" type="id" />
+    <item name="item_name" type="id" />
+    <item name="item_description" type="id" />
+    <item name="item_price" type="id" />
+    <item name="quantity_controls" type="id" />
+    <item name="decrease_button" type="id" />
+    <item name="item_quantity" type="id" />
+    <item name="increase_button" type="id" />
+    <item name="remove_button" type="id" />
+    <item name="recyclerView" type="id" />
+    <item name="tvCurrentView" type="id" />
+    <item name="btnShowUsers" type="id" />
+    <item name="btnShowOrders" type="id" />
+    <item name="tvAddress" type="id" />
+    <item name="btnChangeStatus" type="id" />
+    <item name="tvStatus" type="id" />
+    <item name="tvClientName" type="id" />
+    <item name="tvOrderId" type="id" />
+    <item name="progressBar" type="id" />
+</resources>

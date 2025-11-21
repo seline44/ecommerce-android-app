@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Color for the badge -->
+    <solid android:color="#F39C12" /> <!-- A nice orange for pending -->
+
+    <!--
+        THIS IS THE FIX:
+        Use a smaller, more reasonable corner radius.
+        16dp is a good value for a "pill" shape.
+    -->
+    <corners android:radius="16dp" />
+
+</shape>

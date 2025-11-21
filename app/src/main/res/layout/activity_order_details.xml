@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/detail_order_id_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order Details"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:textAlignment="center"/>
+
+        <!-- Customer & Order Info Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/rounded_corner_bg"
+            android:elevation="4dp">
+
+            <TextView
+                android:id="@+id/detail_order_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Order ID: Loading..."
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <!-- THIS IS THE FIX. ADD THE ID HERE. -->
+            <TextView
+                android:id="@+id/detail_customer_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Customer: Loading..."
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/detail_shipping_address"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Address: Loading..."
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:id="@+id/detail_order_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Amount: Loading..."
+                android:layout_marginTop="12dp"
+                android:textStyle="bold"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/detail_order_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status: LOADING"
+                android:layout_marginTop="12dp"
+                android:paddingVertical="4dp"
+                android:paddingHorizontal="10dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:background="@drawable/status_badge_pending"/>
+        </LinearLayout>
+
+        <!-- Admin Action Buttons -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Actions"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/status_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/rounded_corner_bg"
+            android:paddingHorizontal="8dp"/>
+
+        <Button
+            android:id="@+id/btn_update_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Order Status"
+            android:backgroundTint="#2196F3"
+            android:textColor="@android:color/white"/>
+
+    </LinearLayout>
+</ScrollView>

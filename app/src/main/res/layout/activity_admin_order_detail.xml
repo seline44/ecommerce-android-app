@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    tools:context=".AdminOrderDetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- MAIN TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Order Details"
+            android:textColor="#2C3E50"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:paddingBottom="10dp" />
+
+        <!-- CUSTOMER & ORDER DETAILS CARD -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            card_view:cardCornerRadius="16dp"
+            card_view:cardElevation="4dp"
+            card_view:contentPadding="16dp"
+            card_view:cardBackgroundColor="@color/card_blue_light">  <!-- <<< COLOR ADDED HERE -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="CUSTOMER &amp; ORDER INFO"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#2980B9"
+                    android:gravity="center"
+                    android:paddingBottom="12dp" />
+
+                <!-- Order ID -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Order ID" android:textSize="12sp" android:textColor="#7F8C8D"/>
+                <TextView android:id="@+id/detail_order_id" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#2C3E50" android:textStyle="bold" tools:text="Order #1a2b3c4d" android:layout_marginBottom="12dp"/>
+
+                <!-- Order Date -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date Placed" android:textSize="12sp" android:textColor="#7F8C8D"/>
+                <TextView android:id="@+id/detail_order_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#2C3E50" tools:text="19 Nov 2025, 04:30 PM" android:layout_marginBottom="12dp"/>
+
+                <!-- Customer Name -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Customer Name" android:textSize="12sp" android:textColor="#7F8C8D"/>
+                <TextView android:id="@+id/detail_customer_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#2C3E50" tools:text="John Doe" android:layout_marginBottom="12dp"/>
+
+                <!-- Delivery Address -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delivery Address" android:textSize="12sp" android:textColor="#7F8C8D"/>
+                <TextView android:id="@+id/detail_customer_address" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#2C3E50" tools:text="123 Main Street, Nairobi"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- PAYMENT DETAILS CARD -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            card_view:cardCornerRadius="16dp"
+            card_view:cardElevation="4dp"
+            card_view:contentPadding="16dp"
+            card_view:cardBackgroundColor="@color/card_green_light"> <!-- <<< COLOR ADDED HERE -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PAYMENT DETAILS"
+                    android:textStyle="bold"
+                    android:textColor="#27AE60"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:paddingBottom="12dp" />
+
+                <!-- Payment Contact -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="M-Pesa Contact" android:textSize="12sp" android:textColor="#7F8C8D"/>
+                <TextView android:id="@+id/detail_payment_contact" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" android:textColor="#16A085" android:textStyle="bold" tools:text="0712 345 678" android:layout_marginBottom="12dp"/>
+
+                <!-- Payment Status -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Payment Status"
+                    android:textSize="12sp"
+                    android:textColor="#7F8C8D"/>
+                <TextView
+                    android:id="@+id/detail_payment_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:paddingLeft="12dp"
+                    android:paddingRight="12dp"
+                    android:paddingTop="6dp"
+                    android:paddingBottom="6dp"
+                    tools:text="PENDING"
+                    android:background="@drawable/status_badge_pending"
+                    android:textColor="@android:color/white"
+                    android:minWidth="100dp"/>
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ORDER SUMMARY CARD -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            card_view:cardCornerRadius="16dp"
+            card_view:cardElevation="4dp"
+            card_view:contentPadding="16dp"
+            card_view:cardBackgroundColor="@color/card_red_light">   <!-- <<< COLOR ADDED HERE -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ORDER SUMMARY"
+                    android:textStyle="bold"
+                    android:textColor="#C0392B"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:paddingBottom="12dp" />
+
+                <!-- Dynamic Items Container -->
+                <LinearLayout
+                    android:id="@+id/items_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="8dp" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="?android:attr/listDivider" />
+
+                <!-- Subtotal Row -->
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Subtotal" android:textSize="16sp" android:textColor="#34495E"/>
+                    <TextView android:id="@+id/detail_subtotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:textSize="16sp" android:textColor="#34495E" tools:text="KES 500.00"/>
+                </RelativeLayout>
+
+                <!-- Delivery Fee Row -->
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delivery Fee" android:textSize="16sp" android:textColor="#34495E"/>
+                    <TextView android:id="@+id/detail_delivery_fee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:textSize="16sp" android:textColor="#34495E" tools:text="KES 200.00"/>
+                </RelativeLayout>
+
+                <!-- Divider -->
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="?android:attr/listDivider" />
+
+                <!-- Total Row -->
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total" android:textSize="20sp" android:textStyle="bold" android:textColor="@android:color/black"/>
+                    <TextView android:id="@+id/detail_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:textSize="20sp" android:textStyle="bold" android:textColor="#E74C3C" tools:text="KES 700.00"/>
+                </RelativeLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

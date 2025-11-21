@@ -1,0 +1,68 @@
+plugins {
+    alias(libs.plugins.android.application)
+    id("com.google.gms.google-services")
+
+}
+
+android {
+    namespace "com.example.ecommerceapp"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.ecommerceapp"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+                    'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    // Your existing AndroidX and UI libraries (using your libs alias)
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    implementation libs.recyclerview
+
+    // ------ FIREBASE DEPENDENCIES (THE CORRECT WAY) ------
+
+    // 1. Import the Firebase BoM (Bill of Materials)
+    // This automatically manages versions for all other Firebase libs.
+    implementation platform('com.google.firebase:firebase-bom:33.1.1') // Use a recent version
+
+    // 2. Declare the Firebase products you need WITHOUT versions
+    implementation 'com.google.firebase:firebase-auth'      // For Login/Registration
+    implementation 'com.google.firebase:firebase-firestore' // For the Database
+    implementation 'com.google.firebase:firebase-storage'   // For image uploads
+    implementation 'com.google.firebase:firebase-analytics' // For usage analytics
+
+    // ------ IMAGE LOADING LIBRARY ------
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    implementation libs.camera.camera2.pipe
+    implementation libs.contentpager
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.16.0'
+
+    // --- Testing Libraries ---
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+
+    implementation("com.android.volley:volley:1.2.1")
+}
+
